@@ -1,0 +1,7 @@
+{
+  "name": "FoodFlow - Smart Food Ordering",
+  "description": "A comprehensive food ordering system with Customer, Admin, and Rider portals. Features real-time tracking simulation, AI-powered food recommendations, and comprehensive dashboard analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
